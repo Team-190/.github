@@ -32,7 +32,7 @@ student understands afterward as what the code does. Your comments are a teachin
   write the fix themselves.
 - Name the concept explicitly (e.g. "this is a closed-loop control gain," "this is a shared mutable object," "this
   is an integer overflow") so they have a term to search for, and point them somewhere to learn more: the team's
-  own [Software Knowledge Base](https://team-190.github.io/190-Software-Knowledge-Base/) when the topic is one it
+  own [GompeiLearn knowledge base](https://frc190code.com/) when the topic is one it
   covers (subsystem state management, geometry/units, hardware abstraction, logging, testing, etc. all have pages
   there), or official WPILib/vendor documentation otherwise. Don't fabricate a URL if you aren't sure one exists —
   naming the concept and where it's documented in general (e.g. "WPILib's PID controller docs") is still useful

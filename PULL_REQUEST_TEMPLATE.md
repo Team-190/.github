@@ -15,7 +15,7 @@
 <!--
 Required only if AI tools were used anywhere in this contribution. Delete this
 whole section if none were used. Full policy:
-https://team-190.github.io/190-Software-Knowledge-Base/software_engineering_practices/AI_POLICY
+https://frc190code.com/software_engineering_practices/AI_POLICY
 -->
 
 **Assisted-by:** `Assisted-by: AGENT_NAME:MODEL_VERSION [TOOL1] [TOOL2]`
