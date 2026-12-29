@@ -3,7 +3,7 @@
 This is Team 190's org-wide `.github` repository. It provides:
 
 - **Org profile** — [`profile/README.md`](profile/README.md), shown on [github.com/Team-190](https://github.com/Team-190).
-- **Org-wide default templates** — [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) and [issue templates](.github/ISSUE_TEMPLATE), used automatically by repositories that do not define their own. See the [190 Software Knowledge Base](https://team-190.github.io/190-Software-Knowledge-Base/category/software-engineering-practices) for contributing and security practices.
+- **Org-wide default templates** — [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) and [issue templates](.github/ISSUE_TEMPLATE), used automatically by repositories that do not define their own. See the [GompeiLearn knowledge base](https://frc190code.com/category/software-engineering-practices) for contributing and security practices.
 - **Shared CI** — Onshape → Supabase BOM sync, GompeiLib sync, PR review automation, and Claude draft review workflows under [`.github/workflows`](.github/workflows).
 
 ## Onshape engineering BOM sync
