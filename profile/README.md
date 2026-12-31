@@ -14,12 +14,11 @@ We're a *FIRST* Robotics Competition team based at WPI in Worcester, Massachuset
 
 | Project | What it is |
 |---|---|
-| [**GompeiLearn**](https://github.com/Team-190/GompeiLearn) | The knowledge base and training platform behind frc190code.com |
 | [**GompeiLib**](https://github.com/Team-190/GompeiLib) | The Java library our robots share from season to season |
 | [**GompeiVision**](https://github.com/Team-190/GompeiVision) | Our AprilTag vision system, built for automatic alignment |
-| [**GompeiOS**](https://github.com/Team-190/GompeiOS) | The operating system image for the coprocessors that run GompeiVision |
-| [**GompeiField**](https://github.com/Team-190/GompeiField) | Tools for running a practice or offseason field, all through one hub *(pre-alpha)* |
 | [**GompeiLens**](https://github.com/Team-190/GompeiLens) | Guided camera calibration for GompeiVision and GompeiField *(just started)* |
+| [**GompeiField**](https://github.com/Team-190/GompeiField) | Tools for running a practice or offseason field, all through one hub *(pre-alpha)* |
+| [**GompeiLearn**](https://github.com/Team-190/GompeiLearn) | The knowledge base and training platform behind frc190code.com |
 | [**GompeiHandbook**](https://github.com/Team-190/GompeiHandbook) | Our [team handbook](https://team-190.github.io/GompeiHandbook/): who we are, how we work and what we expect of each other |
 
 ## Using our code
