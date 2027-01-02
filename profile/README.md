@@ -21,8 +21,4 @@ We're a *FIRST* Robotics Competition team based at WPI in Worcester, Massachuset
 | [**GompeiLearn**](https://github.com/Team-190/GompeiLearn) | The knowledge base and training platform behind frc190code.com |
 | [**GompeiHandbook**](https://github.com/Team-190/GompeiHandbook) | Our [team handbook](https://team-190.github.io/GompeiHandbook/): who we are, how we work and what we expect of each other |
 
-## Using our code
-
-Look around, learn from it, and borrow ideas. Check each repo for its license before reusing code. We build these projects for our own robots first, so we can't promise support, especially during build season.
-
 *Gompei is WPI's goat mascot. Go Goats!* 🐐
